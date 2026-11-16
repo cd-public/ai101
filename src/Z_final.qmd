@@ -32,11 +32,10 @@ The final is described in 3 ways.
 
 ### Early submissions
 
-- For every 24 hours early your assignment is turned in, you may reduce each minimum word count by 50 words.
-    - By 11:00 AM on Mon., May 4th: 450 words each, 3150 total.
-    - By 11:00 AM on Sun., May 3rd: 400 words each, 2800 total.
-    - By 11:00 AM on Sat., May 2nd: 350 words each, 2450 total.
-    - The final may not be submitted prior to Sat. due to Study Days.
+- For every 24 hours early your assignment is turned in, you may reduce each sections' minimum word count by 50 words.
+    - By 11:00 AM on Sun., Dec 6th: 450 words each, 3150 total.
+    - By 11:00 AM on Sat., Dec 5th: 400 words each, 2800 total.
+    - By 11:00 AM on Fri., Dec 4th: 350 words each, 2450 total.
     
 ### Late Submissions
 
@@ -55,12 +54,24 @@ The final is described in 3 ways.
 - Include an exact quote and the relevant context.
 - Include at least on exact quote with citation in when answering each of the 7 questions.
     - You may use external sources other than these to support your perspective.
+- You are welcome to include other citations; these constitute the minimum.
+- I am ambivalent about citation style, but if I were you I would include text in quotations with a hyperlink to a video with a timestamp.
+- Here is an example:
+    - It has quotation marks.
+    - It has a hyperlink to an original source.
+    - Since the original source is a video, it includes a time-stamp (13215s).
+    - Here is the full link text, for reference:  `https://www.youtube.com/watch?v=yDp3cB5fHXQ&t=13215s`
+
+> ["The hot new tool in the stealing tools box is 'Generative AI' like ChatGPT, Stable Diffusion, or Midjourney, which produce new art or words on command using a process known as 'stealing'. Sorry, that's an over-simplification. The process is called, um <papers rustling> 'complicated stealing'."](https://www.youtube.com/watch?v=yDp3cB5fHXQ&t=13215s)
+
+
+
 
 ## Structure
 
 - Each of the 7 questions, which you answer, must be answer with minimally the follow.
-        - A thesis statement of approximately 140-280 characters stating your view on the question.
-        - A supporting citation, either from the 6 sources provided above, some other content of the course, or a source you find yourself.
+    - A thesis statement of approximately 140-280 characters stating your view on the question.
+    - A supporting citation, either from the 6 sources provided above, some other content of the course, or a source you find yourself.
 
 # Submission Instructions
 
@@ -83,5 +94,5 @@ The final is described in 3 ways.
 - You may use AI/LLMs/ChatGPT et al. but I don't expect it to be able to:
     - Easily pull quotes from long-form video essays.
     - Have your own opinion on any of the seven main questions.
-- Include AI generated text in quotations, and provide citations to AI generated ideas, as you would to any other source, such a video essay or Wikipedia.
-- AI/LLMs/ChatGPT et al. do not count toward your seven total citations.
+- If you incorporate any AI generated text, include it within a quotation, and provide citations to AI generated ideas, as you would to any other source, such a video essay or Wikipedia.
+- AI/LLMs/ChatGPT et al. do not count toward your seven total citations, but they may be used to identify additional primary sources for citations.
