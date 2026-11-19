@@ -23,7 +23,7 @@ The final is described in 3 ways.
 - Address each of these seven (7) questions with a minimum of 500 words in the context of the paper.
     -    How do you define "big data and human-centered computing" related to AI? (500+)
          -   Do you regard AI as "big data"? (500+)
-         -   Do you regard AI as AI "human-centered"? (500+)
+         -   Do you regard AI as "human-centered"? (500+)
     -    How do you define "democratic institutions" related to AI? (500+)
          -   Do you find AI strengthens or weakens democratic institutions? (500+)
     -    How do you define "climate change" related to AI? (500+)
