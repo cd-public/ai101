@@ -51,7 +51,7 @@ compress = dice[:,:5]
 print(compress)
 ```
   
-- What this does is takes a sub-matrix `[:,:6]`
+- What this does is takes a sub-matrix `[:,:5]`
   	- `:` is used to give a range, like from position 4 until position 7 as `4:7`
 	- When given with no leading or trailing value, the minimum or maximum location in a matrix is used.
 	- So `[:,:]` would mean all rows, all columns.
@@ -140,4 +140,3 @@ key = np.array([
     - Performs the multiplications to classify each of the compressed die.
     - Either is correct in all cases (same as `key`), or
     - Has a note of 1000 words explaining what you tried, why, and why it didn't work.
-- I plan to show my solution Monday.
