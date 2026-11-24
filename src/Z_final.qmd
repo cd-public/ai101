@@ -23,7 +23,7 @@ The final is described in 3 ways.
 - Address each of these seven (7) questions with a minimum of 500 words in the context of the paper.
     -    How do you define "big data and human-centered computing" related to AI? (500+)
          -   Do you regard AI as "big data"? (500+)
-         -   Do you regard AI as AI "human-centered"? (500+)
+         -   Do you regard AI as "human-centered"? (500+)
     -    How do you define "democratic institutions" related to AI? (500+)
          -   Do you find AI strengthens or weakens democratic institutions? (500+)
     -    How do you define "climate change" related to AI? (500+)
@@ -96,5 +96,7 @@ The final is described in 3 ways.
 - You may use AI/LLMs/ChatGPT et al. but I don't expect it to be able to:
     - Easily pull quotes from long-form video essays.
     - Have your own opinion on any of the seven main questions.
+- Include AI generated text in quotations, and provide citations to AI generated ideas, as you would to any other source, such a video essay or Wikipedia.
+- AI/LLMs/ChatGPT et al. do not count toward your seven total citations.
 - If you incorporate any AI generated text, include it within a quotation, and provide citations to AI generated ideas, as you would to any other source, such a video essay or Wikipedia.
 - AI/LLMs/ChatGPT et al. do not count toward your seven total citations, but they may be used to identify additional primary sources for citations.
