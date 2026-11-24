@@ -41,8 +41,8 @@ format: html
 |0bX|11/03|[`None`](https://events.willamette.edu/e/7358)|[Nightmare](82_nightmare.md)|
 |0xA|11/10|[Learning](90_learning.qmd)|[Training](91_train.qmd)|
 |0xB|11/17|[XOR](A0_xor.qmd)|[Compression](A1_compress.qmd)| <!-- XOR -->
-|0xC|11/24|[Markov](B0_markov.qmd)|[`None`](https://events.willamette.edu/e/7373)|| 
-|0xD|12/01|[Cloud](D0_cloud.qmd)|[Perspectives](D1_perspect.qmd)|
+|0xC|11/24|[Cloud](D0_cloud.qmd)|[`None`](https://events.willamette.edu/e/7373)|| 
+|0xD|12/01|[Markov](B0_markov.qmd)|[Perspectives](D1_perspect.qmd)|
 
 *The final is described [here](Z_final.qmd) and is due [Monday, December 7th at 11:00 a.m.](https://my.willamette.edu/site/registrar/info/mywu-summative-evaluations).
 
