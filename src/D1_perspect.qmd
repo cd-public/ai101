@@ -7,7 +7,7 @@ format: html
 
 This lab assignment introduces the content of the final cumulative assessment, a term paper.
 
-It will be due [Tuesday, May 5th, at 11:00 am](https://my.willamette.edu/site/registrar/info/mywu-summative-evaluations).
+It will be due [Monday, December 7th, at 11:00 am](https://my.willamette.edu/site/registrar/info/mywu-summative-evaluations).
 
 It is described [here](Z_final.qmd).
 
