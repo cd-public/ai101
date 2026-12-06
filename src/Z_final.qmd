@@ -40,7 +40,7 @@ The final is described in 3 ways.
 ### Late Submissions
 
 - Late submissions will not be accepted.
-    - A missing submission on May 5th at 11:00 AM will result in a failed final and a maximum course grade of a C.
+    - A missing submission on December 7th at 11:00 AM will result in a failed final and a maximum course grade of a C.
 
 ## Citations
 
@@ -52,9 +52,12 @@ The final is described in 3 ways.
     - ["Salmon People: The Fight to Preserve a Way of Life" - Oregon Field Guide](https://player.pbs.org/viralplayer/3077392000/)
     - ["Timnit Gebru: Is AI racist and antidemocratic?" - Talk to Al Jazeera](https://www.youtube.com/watch?v=vUJVzIdRSnQ)
 - Include an exact quote and the relevant context.
-- Include at least on exact quote with citation in when answering each of the 7 questions.
+- Include at least one exact quote with citation when answering each of the 7 questions.
     - You may use external sources other than these to support your perspective.
 - You are welcome to include other citations; these constitute the minimum.
+    - Minimum: 7 quotations.
+    - Minimum: 1 quotation per section.
+    - Minimum: Quote each of the above 6 sources at least once.
 - I am ambivalent about citation style, but if I were you I would include text in quotations with a hyperlink to a video with a timestamp.
 - Here is an example:
     - It has quotation marks.
