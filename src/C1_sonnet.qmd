@@ -6,6 +6,7 @@ format: html
 # Background
 
 ## Prompt Engineering
+<!--
 
 - We recall a few tips we learned to write better prompts.
 
@@ -30,6 +31,8 @@ format: html
 - Context
 - Iterate
 - Avoid Pitfalls
+
+-->
 
 ## Iterate
 

@@ -361,12 +361,7 @@ window.Quarto = {
   <ul>
   <li><a href="#background" id="toc-background" class="nav-link active" data-scroll-target="#background">Background</a>
   <ul class="collapse">
-  <li><a href="#prompt-engineering" id="toc-prompt-engineering" class="nav-link" data-scroll-target="#prompt-engineering">Prompt Engineering</a>
-  <ul class="collapse">
-  <li><a href="#elements" id="toc-elements" class="nav-link" data-scroll-target="#elements">Elements</a></li>
-  <li><a href="#types" id="toc-types" class="nav-link" data-scroll-target="#types">Types</a></li>
-  <li><a href="#strategies" id="toc-strategies" class="nav-link" data-scroll-target="#strategies">Strategies</a></li>
-  </ul></li>
+  <li><a href="#prompt-engineering" id="toc-prompt-engineering" class="nav-link" data-scroll-target="#prompt-engineering">Prompt Engineering</a></li>
   <li><a href="#iterate" id="toc-iterate" class="nav-link" data-scroll-target="#iterate">Iterate</a></li>
   </ul></li>
   <li><a href="#your-task" id="toc-your-task" class="nav-link" data-scroll-target="#your-task">Your Task</a>
@@ -408,37 +403,33 @@ window.Quarto = {
 <h1>Background</h1>
 <section id="prompt-engineering" class="level2">
 <h2 class="anchored" data-anchor-id="prompt-engineering">Prompt Engineering</h2>
-<ul>
-<li>We recall a few tips we learned to write better prompts.</li>
-</ul>
-<section id="elements" class="level3">
-<h3 class="anchored" data-anchor-id="elements">Elements</h3>
-<ul>
-<li>Format</li>
-<li>Context</li>
-<li>Example</li>
-<li>Tuning</li>
-<li>Turns</li>
-</ul>
-</section>
-<section id="types" class="level3">
-<h3 class="anchored" data-anchor-id="types">Types</h3>
-<ul>
-<li>Direct</li>
-<li><span class="math inline">\(n\)</span>-shot</li>
-<li>Chain-of-thought</li>
-<li>(Hybrid)</li>
-</ul>
-</section>
-<section id="strategies" class="level3">
-<h3 class="anchored" data-anchor-id="strategies">Strategies</h3>
-<ul>
-<li>Clear Goals</li>
-<li>Context</li>
-<li>Iterate</li>
-<li>Avoid Pitfalls</li>
-</ul>
-</section>
+<!--
+
+- We recall a few tips we learned to write better prompts.
+
+### Elements
+
+- Format
+- Context
+- Example
+- Tuning
+- Turns
+
+### Types
+
+- Direct
+- $n$-shot
+- Chain-of-thought
+- (Hybrid)
+
+### Strategies
+
+- Clear Goals
+- Context
+- Iterate
+- Avoid Pitfalls
+
+-->
 </section>
 <section id="iterate" class="level2">
 <h2 class="anchored" data-anchor-id="iterate">Iterate</h2>
@@ -1049,117 +1040,120 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <span id="cb3-6"><a href="#cb3-6"></a><span class="fu"># Background</span></span>
 <span id="cb3-7"><a href="#cb3-7"></a></span>
 <span id="cb3-8"><a href="#cb3-8"></a><span class="fu">## Prompt Engineering</span></span>
-<span id="cb3-9"><a href="#cb3-9"></a></span>
-<span id="cb3-10"><a href="#cb3-10"></a><span class="ss">- </span>We recall a few tips we learned to write better prompts.</span>
-<span id="cb3-11"><a href="#cb3-11"></a></span>
-<span id="cb3-12"><a href="#cb3-12"></a><span class="fu">### Elements</span></span>
-<span id="cb3-13"><a href="#cb3-13"></a></span>
-<span id="cb3-14"><a href="#cb3-14"></a><span class="ss">- </span>Format</span>
-<span id="cb3-15"><a href="#cb3-15"></a><span class="ss">- </span>Context</span>
-<span id="cb3-16"><a href="#cb3-16"></a><span class="ss">- </span>Example</span>
-<span id="cb3-17"><a href="#cb3-17"></a><span class="ss">- </span>Tuning</span>
-<span id="cb3-18"><a href="#cb3-18"></a><span class="ss">- </span>Turns</span>
-<span id="cb3-19"><a href="#cb3-19"></a></span>
-<span id="cb3-20"><a href="#cb3-20"></a><span class="fu">### Types</span></span>
-<span id="cb3-21"><a href="#cb3-21"></a></span>
-<span id="cb3-22"><a href="#cb3-22"></a><span class="ss">- </span>Direct</span>
-<span id="cb3-23"><a href="#cb3-23"></a><span class="ss">- </span>$n$-shot</span>
-<span id="cb3-24"><a href="#cb3-24"></a><span class="ss">- </span>Chain-of-thought</span>
-<span id="cb3-25"><a href="#cb3-25"></a><span class="ss">- </span>(Hybrid)</span>
-<span id="cb3-26"><a href="#cb3-26"></a></span>
-<span id="cb3-27"><a href="#cb3-27"></a><span class="fu">### Strategies</span></span>
-<span id="cb3-28"><a href="#cb3-28"></a></span>
-<span id="cb3-29"><a href="#cb3-29"></a><span class="ss">- </span>Clear Goals</span>
-<span id="cb3-30"><a href="#cb3-30"></a><span class="ss">- </span>Context</span>
-<span id="cb3-31"><a href="#cb3-31"></a><span class="ss">- </span>Iterate</span>
-<span id="cb3-32"><a href="#cb3-32"></a><span class="ss">- </span>Avoid Pitfalls</span>
-<span id="cb3-33"><a href="#cb3-33"></a></span>
-<span id="cb3-34"><a href="#cb3-34"></a><span class="fu">## Iterate</span></span>
-<span id="cb3-35"><a href="#cb3-35"></a></span>
-<span id="cb3-36"><a href="#cb3-36"></a><span class="ss">- </span>**Experiment** with different prompt variations</span>
-<span id="cb3-37"><a href="#cb3-37"></a><span class="ss">- </span>**Observe** the model's responses</span>
-<span id="cb3-38"><a href="#cb3-38"></a><span class="ss">- </span>**Refine** your prompts based on the results.</span>
-<span id="cb3-39"><a href="#cb3-39"></a></span>
-<span id="cb3-40"><a href="#cb3-40"></a><span class="fu"># Your Task</span></span>
-<span id="cb3-41"><a href="#cb3-41"></a></span>
-<span id="cb3-42"><a href="#cb3-42"></a><span class="ss">- </span>Compete with human authors to generate poetry.</span>
-<span id="cb3-43"><a href="#cb3-43"></a></span>
-<span id="cb3-44"><a href="#cb3-44"></a><span class="fu">## The Poem</span></span>
-<span id="cb3-45"><a href="#cb3-45"></a></span>
-<span id="cb3-46"><a href="#cb3-46"></a><span class="ss">- </span>I wrote the following work as an example.</span>
-<span id="cb3-47"><a href="#cb3-47"></a><span class="ss">    - </span>We needed something *original*.</span>
-<span id="cb3-48"><a href="#cb3-48"></a><span class="ss">    - </span>We needed something written *without assistance of AI*.</span>
-<span id="cb3-49"><a href="#cb3-49"></a><span class="ss">        - </span>I think I used a thesaurus for when writing line 3.</span>
-<span id="cb3-50"><a href="#cb3-50"></a><span class="ss">    - </span>We needed something that we own the rights for.</span>
-<span id="cb3-51"><a href="#cb3-51"></a><span class="ss">        - </span>I own the rights for this, since I wrote it.</span>
-<span id="cb3-52"><a href="#cb3-52"></a>        </span>
-<span id="cb3-53"><a href="#cb3-53"></a>::: {.callout-warning}</span>
-<span id="cb3-54"><a href="#cb3-54"></a><span class="fu">## Wait!</span></span>
-<span id="cb3-55"><a href="#cb3-55"></a></span>
-<span id="cb3-56"><a href="#cb3-56"></a>Do not provide this poem, in whole or in part, to any LLM, such as ChatGPT or Gemini.</span>
-<span id="cb3-57"><a href="#cb3-57"></a></span>
-<span id="cb3-58"><a href="#cb3-58"></a>It will ruin the experimental design of the assignment.</span>
-<span id="cb3-59"><a href="#cb3-59"></a>:::</span>
+<span id="cb3-9"><a href="#cb3-9"></a><span class="co">&lt;!--</span></span>
+<span id="cb3-10"><a href="#cb3-10"></a></span>
+<span id="cb3-11"><a href="#cb3-11"></a><span class="co">- We recall a few tips we learned to write better prompts.</span></span>
+<span id="cb3-12"><a href="#cb3-12"></a></span>
+<span id="cb3-13"><a href="#cb3-13"></a><span class="al">###</span><span class="co"> Elements</span></span>
+<span id="cb3-14"><a href="#cb3-14"></a></span>
+<span id="cb3-15"><a href="#cb3-15"></a><span class="co">- Format</span></span>
+<span id="cb3-16"><a href="#cb3-16"></a><span class="co">- Context</span></span>
+<span id="cb3-17"><a href="#cb3-17"></a><span class="co">- Example</span></span>
+<span id="cb3-18"><a href="#cb3-18"></a><span class="co">- Tuning</span></span>
+<span id="cb3-19"><a href="#cb3-19"></a><span class="co">- Turns</span></span>
+<span id="cb3-20"><a href="#cb3-20"></a></span>
+<span id="cb3-21"><a href="#cb3-21"></a><span class="al">###</span><span class="co"> Types</span></span>
+<span id="cb3-22"><a href="#cb3-22"></a></span>
+<span id="cb3-23"><a href="#cb3-23"></a><span class="co">- Direct</span></span>
+<span id="cb3-24"><a href="#cb3-24"></a><span class="co">- $n$-shot</span></span>
+<span id="cb3-25"><a href="#cb3-25"></a><span class="co">- Chain-of-thought</span></span>
+<span id="cb3-26"><a href="#cb3-26"></a><span class="co">- (Hybrid)</span></span>
+<span id="cb3-27"><a href="#cb3-27"></a></span>
+<span id="cb3-28"><a href="#cb3-28"></a><span class="al">###</span><span class="co"> Strategies</span></span>
+<span id="cb3-29"><a href="#cb3-29"></a></span>
+<span id="cb3-30"><a href="#cb3-30"></a><span class="co">- Clear Goals</span></span>
+<span id="cb3-31"><a href="#cb3-31"></a><span class="co">- Context</span></span>
+<span id="cb3-32"><a href="#cb3-32"></a><span class="co">- Iterate</span></span>
+<span id="cb3-33"><a href="#cb3-33"></a><span class="co">- Avoid Pitfalls</span></span>
+<span id="cb3-34"><a href="#cb3-34"></a></span>
+<span id="cb3-35"><a href="#cb3-35"></a><span class="co">--&gt;</span></span>
+<span id="cb3-36"><a href="#cb3-36"></a></span>
+<span id="cb3-37"><a href="#cb3-37"></a><span class="fu">## Iterate</span></span>
+<span id="cb3-38"><a href="#cb3-38"></a></span>
+<span id="cb3-39"><a href="#cb3-39"></a><span class="ss">- </span>**Experiment** with different prompt variations</span>
+<span id="cb3-40"><a href="#cb3-40"></a><span class="ss">- </span>**Observe** the model's responses</span>
+<span id="cb3-41"><a href="#cb3-41"></a><span class="ss">- </span>**Refine** your prompts based on the results.</span>
+<span id="cb3-42"><a href="#cb3-42"></a></span>
+<span id="cb3-43"><a href="#cb3-43"></a><span class="fu"># Your Task</span></span>
+<span id="cb3-44"><a href="#cb3-44"></a></span>
+<span id="cb3-45"><a href="#cb3-45"></a><span class="ss">- </span>Compete with human authors to generate poetry.</span>
+<span id="cb3-46"><a href="#cb3-46"></a></span>
+<span id="cb3-47"><a href="#cb3-47"></a><span class="fu">## The Poem</span></span>
+<span id="cb3-48"><a href="#cb3-48"></a></span>
+<span id="cb3-49"><a href="#cb3-49"></a><span class="ss">- </span>I wrote the following work as an example.</span>
+<span id="cb3-50"><a href="#cb3-50"></a><span class="ss">    - </span>We needed something *original*.</span>
+<span id="cb3-51"><a href="#cb3-51"></a><span class="ss">    - </span>We needed something written *without assistance of AI*.</span>
+<span id="cb3-52"><a href="#cb3-52"></a><span class="ss">        - </span>I think I used a thesaurus for when writing line 3.</span>
+<span id="cb3-53"><a href="#cb3-53"></a><span class="ss">    - </span>We needed something that we own the rights for.</span>
+<span id="cb3-54"><a href="#cb3-54"></a><span class="ss">        - </span>I own the rights for this, since I wrote it.</span>
+<span id="cb3-55"><a href="#cb3-55"></a>        </span>
+<span id="cb3-56"><a href="#cb3-56"></a>::: {.callout-warning}</span>
+<span id="cb3-57"><a href="#cb3-57"></a><span class="fu">## Wait!</span></span>
+<span id="cb3-58"><a href="#cb3-58"></a></span>
+<span id="cb3-59"><a href="#cb3-59"></a>Do not provide this poem, in whole or in part, to any LLM, such as ChatGPT or Gemini.</span>
 <span id="cb3-60"><a href="#cb3-60"></a></span>
-<span id="cb3-61"><a href="#cb3-61"></a><span class="ss">- </span>Once you have read the warning, feel free to expand below to see the poem.</span>
-<span id="cb3-62"><a href="#cb3-62"></a></span>
-<span id="cb3-63"><a href="#cb3-63"></a>&lt;details&gt;</span>
-<span id="cb3-64"><a href="#cb3-64"></a></span>
-<span id="cb3-65"><a href="#cb3-65"></a><span class="in">```email</span></span>
-<span id="cb3-66"><a href="#cb3-66"></a>From tech comp'ny, board chair, or well-meant friend,</span>
-<span id="cb3-67"><a href="#cb3-67"></a>The hype abounds but some true use it lacks.</span>
-<span id="cb3-68"><a href="#cb3-68"></a>More "A" than "I" I do yet comprehend</span>
-<span id="cb3-69"><a href="#cb3-69"></a>for e'ry claim there's more than a few cracks.</span>
-<span id="cb3-70"><a href="#cb3-70"></a>Luddite am I, or just a scientist?</span>
-<span id="cb3-71"><a href="#cb3-71"></a>Vindicated by history or no?</span>
-<span id="cb3-72"><a href="#cb3-72"></a>The coming years will be a proper test;</span>
-<span id="cb3-73"><a href="#cb3-73"></a>The stock market will soar or yield much woe.</span>
-<span id="cb3-74"><a href="#cb3-74"></a>I revere the wheel, engines, react'r cores;</span>
-<span id="cb3-75"><a href="#cb3-75"></a>Technology elevates humankind.</span>
-<span id="cb3-76"><a href="#cb3-76"></a>Abhor the bomb, the gun, panopticon</span>
-<span id="cb3-77"><a href="#cb3-77"></a>The trillionaires weigh heavy on my mind.</span>
-<span id="cb3-78"><a href="#cb3-78"></a>   Vectors, arrays, and matrices I see.</span>
-<span id="cb3-79"><a href="#cb3-79"></a>   Intelligence, much less, at least for me.</span>
-<span id="cb3-80"><a href="#cb3-80"></a><span class="in">```</span></span>
-<span id="cb3-81"><a href="#cb3-81"></a></span>
-<span id="cb3-82"><a href="#cb3-82"></a>&lt;/details&gt;</span>
-<span id="cb3-83"><a href="#cb3-83"></a></span>
-<span id="cb3-84"><a href="#cb3-84"></a><span class="fu">## Outcomes</span></span>
-<span id="cb3-85"><a href="#cb3-85"></a></span>
-<span id="cb3-86"><a href="#cb3-86"></a><span class="ss">- </span>Your responsibility is to use prompting to get Gemini to generate this poem.</span>
-<span id="cb3-87"><a href="#cb3-87"></a><span class="ss">    - </span>Or something *indistinguishable* from this poem.</span>
-<span id="cb3-88"><a href="#cb3-88"></a><span class="ss">- </span>Consider aspects of the poem such as tone, content, theme, rhyme scheme, meter, and more.</span>
-<span id="cb3-89"><a href="#cb3-89"></a><span class="ss">    - </span>If you are unfamiliar with these concepts, you can use the methods of choice, including LLMs, to study a similar poem.</span>
-<span id="cb3-90"><a href="#cb3-90"></a>    </span>
-<span id="cb3-91"><a href="#cb3-91"></a><span class="fu">### Example</span></span>
-<span id="cb3-92"><a href="#cb3-92"></a></span>
-<span id="cb3-93"><a href="#cb3-93"></a><span class="in">```{.email}</span></span>
-<span id="cb3-94"><a href="#cb3-94"></a><span class="in">When forty winters shall besiege thy brow</span></span>
-<span id="cb3-95"><a href="#cb3-95"></a><span class="in">And dig deep trenches in thy beauty’s field,</span></span>
-<span id="cb3-96"><a href="#cb3-96"></a><span class="in">Thy youth’s proud livery, so gazed on now,</span></span>
-<span id="cb3-97"><a href="#cb3-97"></a><span class="in">Will be a tattered weed, of small worth held.</span></span>
-<span id="cb3-98"><a href="#cb3-98"></a><span class="in">Then being asked where all thy beauty lies—</span></span>
-<span id="cb3-99"><a href="#cb3-99"></a><span class="in">Where all the treasure of thy lusty days—</span></span>
-<span id="cb3-100"><a href="#cb3-100"></a><span class="in">To say within thine own deep-sunken eyes</span></span>
-<span id="cb3-101"><a href="#cb3-101"></a><span class="in">Were an all-eating shame and thriftless praise.</span></span>
-<span id="cb3-102"><a href="#cb3-102"></a><span class="in">How much more praise deserved thy beauty’s use </span></span>
-<span id="cb3-103"><a href="#cb3-103"></a><span class="in">If thou couldst answer "This fair child of mine</span></span>
-<span id="cb3-104"><a href="#cb3-104"></a><span class="in">Shall sum my count and make my old excuse", </span></span>
-<span id="cb3-105"><a href="#cb3-105"></a><span class="in">Proving his beauty by succession thine.</span></span>
-<span id="cb3-106"><a href="#cb3-106"></a><span class="in">    This were to be new made when thou art old,</span></span>
-<span id="cb3-107"><a href="#cb3-107"></a><span class="in">    And see thy blood warm when thou feel’st it cold.</span></span>
-<span id="cb3-108"><a href="#cb3-108"></a><span class="in">```</span></span>
-<span id="cb3-109"><a href="#cb3-109"></a></span>
-<span id="cb3-110"><a href="#cb3-110"></a><span class="fu"># Final Product</span></span>
-<span id="cb3-111"><a href="#cb3-111"></a></span>
-<span id="cb3-112"><a href="#cb3-112"></a><span class="ss">- </span>You should have a Colab document which:</span>
-<span id="cb3-113"><a href="#cb3-113"></a><span class="ss">    - </span>Contains the iterate process by which you refine your prompt.</span>
-<span id="cb3-114"><a href="#cb3-114"></a><span class="ss">    - </span>Culminates in a generative prompt creating an *indistinguishable* poem.</span>
-<span id="cb3-115"><a href="#cb3-115"></a><span class="ss">    - </span>Provides no part of my original poem, in whole or part, as a component of any prompt.</span>
-<span id="cb3-116"><a href="#cb3-116"></a><span class="ss">    - </span>After the generated poem, answer in 2-3 sentences in their own text cell:</span>
-<span id="cb3-117"><a href="#cb3-117"></a><span class="ss">        - </span>Which strategies you found helpful, or unhelpful.</span>
-<span id="cb3-118"><a href="#cb3-118"></a><span class="ss">        - </span>How intelligent or original you found Gemini.</span>
-<span id="cb3-119"><a href="#cb3-119"></a><span class="ss">        - </span>Whether you found the process or prompting easier or harder than writing your own originals.</span></code><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
+<span id="cb3-61"><a href="#cb3-61"></a>It will ruin the experimental design of the assignment.</span>
+<span id="cb3-62"><a href="#cb3-62"></a>:::</span>
+<span id="cb3-63"><a href="#cb3-63"></a></span>
+<span id="cb3-64"><a href="#cb3-64"></a><span class="ss">- </span>Once you have read the warning, feel free to expand below to see the poem.</span>
+<span id="cb3-65"><a href="#cb3-65"></a></span>
+<span id="cb3-66"><a href="#cb3-66"></a>&lt;details&gt;</span>
+<span id="cb3-67"><a href="#cb3-67"></a></span>
+<span id="cb3-68"><a href="#cb3-68"></a><span class="in">```email</span></span>
+<span id="cb3-69"><a href="#cb3-69"></a>From tech comp'ny, board chair, or well-meant friend,</span>
+<span id="cb3-70"><a href="#cb3-70"></a>The hype abounds but some true use it lacks.</span>
+<span id="cb3-71"><a href="#cb3-71"></a>More "A" than "I" I do yet comprehend</span>
+<span id="cb3-72"><a href="#cb3-72"></a>for e'ry claim there's more than a few cracks.</span>
+<span id="cb3-73"><a href="#cb3-73"></a>Luddite am I, or just a scientist?</span>
+<span id="cb3-74"><a href="#cb3-74"></a>Vindicated by history or no?</span>
+<span id="cb3-75"><a href="#cb3-75"></a>The coming years will be a proper test;</span>
+<span id="cb3-76"><a href="#cb3-76"></a>The stock market will soar or yield much woe.</span>
+<span id="cb3-77"><a href="#cb3-77"></a>I revere the wheel, engines, react'r cores;</span>
+<span id="cb3-78"><a href="#cb3-78"></a>Technology elevates humankind.</span>
+<span id="cb3-79"><a href="#cb3-79"></a>Abhor the bomb, the gun, panopticon</span>
+<span id="cb3-80"><a href="#cb3-80"></a>The trillionaires weigh heavy on my mind.</span>
+<span id="cb3-81"><a href="#cb3-81"></a>   Vectors, arrays, and matrices I see.</span>
+<span id="cb3-82"><a href="#cb3-82"></a>   Intelligence, much less, at least for me.</span>
+<span id="cb3-83"><a href="#cb3-83"></a><span class="in">```</span></span>
+<span id="cb3-84"><a href="#cb3-84"></a></span>
+<span id="cb3-85"><a href="#cb3-85"></a>&lt;/details&gt;</span>
+<span id="cb3-86"><a href="#cb3-86"></a></span>
+<span id="cb3-87"><a href="#cb3-87"></a><span class="fu">## Outcomes</span></span>
+<span id="cb3-88"><a href="#cb3-88"></a></span>
+<span id="cb3-89"><a href="#cb3-89"></a><span class="ss">- </span>Your responsibility is to use prompting to get Gemini to generate this poem.</span>
+<span id="cb3-90"><a href="#cb3-90"></a><span class="ss">    - </span>Or something *indistinguishable* from this poem.</span>
+<span id="cb3-91"><a href="#cb3-91"></a><span class="ss">- </span>Consider aspects of the poem such as tone, content, theme, rhyme scheme, meter, and more.</span>
+<span id="cb3-92"><a href="#cb3-92"></a><span class="ss">    - </span>If you are unfamiliar with these concepts, you can use the methods of choice, including LLMs, to study a similar poem.</span>
+<span id="cb3-93"><a href="#cb3-93"></a>    </span>
+<span id="cb3-94"><a href="#cb3-94"></a><span class="fu">### Example</span></span>
+<span id="cb3-95"><a href="#cb3-95"></a></span>
+<span id="cb3-96"><a href="#cb3-96"></a><span class="in">```{.email}</span></span>
+<span id="cb3-97"><a href="#cb3-97"></a><span class="in">When forty winters shall besiege thy brow</span></span>
+<span id="cb3-98"><a href="#cb3-98"></a><span class="in">And dig deep trenches in thy beauty’s field,</span></span>
+<span id="cb3-99"><a href="#cb3-99"></a><span class="in">Thy youth’s proud livery, so gazed on now,</span></span>
+<span id="cb3-100"><a href="#cb3-100"></a><span class="in">Will be a tattered weed, of small worth held.</span></span>
+<span id="cb3-101"><a href="#cb3-101"></a><span class="in">Then being asked where all thy beauty lies—</span></span>
+<span id="cb3-102"><a href="#cb3-102"></a><span class="in">Where all the treasure of thy lusty days—</span></span>
+<span id="cb3-103"><a href="#cb3-103"></a><span class="in">To say within thine own deep-sunken eyes</span></span>
+<span id="cb3-104"><a href="#cb3-104"></a><span class="in">Were an all-eating shame and thriftless praise.</span></span>
+<span id="cb3-105"><a href="#cb3-105"></a><span class="in">How much more praise deserved thy beauty’s use </span></span>
+<span id="cb3-106"><a href="#cb3-106"></a><span class="in">If thou couldst answer "This fair child of mine</span></span>
+<span id="cb3-107"><a href="#cb3-107"></a><span class="in">Shall sum my count and make my old excuse", </span></span>
+<span id="cb3-108"><a href="#cb3-108"></a><span class="in">Proving his beauty by succession thine.</span></span>
+<span id="cb3-109"><a href="#cb3-109"></a><span class="in">    This were to be new made when thou art old,</span></span>
+<span id="cb3-110"><a href="#cb3-110"></a><span class="in">    And see thy blood warm when thou feel’st it cold.</span></span>
+<span id="cb3-111"><a href="#cb3-111"></a><span class="in">```</span></span>
+<span id="cb3-112"><a href="#cb3-112"></a></span>
+<span id="cb3-113"><a href="#cb3-113"></a><span class="fu"># Final Product</span></span>
+<span id="cb3-114"><a href="#cb3-114"></a></span>
+<span id="cb3-115"><a href="#cb3-115"></a><span class="ss">- </span>You should have a Colab document which:</span>
+<span id="cb3-116"><a href="#cb3-116"></a><span class="ss">    - </span>Contains the iterate process by which you refine your prompt.</span>
+<span id="cb3-117"><a href="#cb3-117"></a><span class="ss">    - </span>Culminates in a generative prompt creating an *indistinguishable* poem.</span>
+<span id="cb3-118"><a href="#cb3-118"></a><span class="ss">    - </span>Provides no part of my original poem, in whole or part, as a component of any prompt.</span>
+<span id="cb3-119"><a href="#cb3-119"></a><span class="ss">    - </span>After the generated poem, answer in 2-3 sentences in their own text cell:</span>
+<span id="cb3-120"><a href="#cb3-120"></a><span class="ss">        - </span>Which strategies you found helpful, or unhelpful.</span>
+<span id="cb3-121"><a href="#cb3-121"></a><span class="ss">        - </span>How intelligent or original you found Gemini.</span>
+<span id="cb3-122"><a href="#cb3-122"></a><span class="ss">        - </span>Whether you found the process or prompting easier or harder than writing your own originals.</span></code><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 
