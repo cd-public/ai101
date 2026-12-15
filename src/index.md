@@ -45,7 +45,7 @@ format: html
 |0xD|04/19|[Cloud](D0_cloud.qmd)|[Perspectives](D1_perspect.qmd)|| 
 |0xE|04/26|[Markov](B0_markov.qmd)|[`None`](https://events.willamette.edu/e/7428)|
 
-*The final is described [here](Z_final.qmd) and is due [Monday, December 7th at 11:00 a.m.](https://my.willamette.edu/site/registrar/info/mywu-summative-evaluations).
+*The final is described [here](Z_final.qmd) and is due [onday, May 3rd, at 11:00 am](https://my.willamette.edu/site/registrar/info/mywu-summative-evaluations).
 
 
 # Recordings
